@@ -37,8 +37,9 @@ twelve ready-to-run plans for 5K through marathon.**
 </div>
 
 
-> **Written by [Patrick Wiloak](./ABOUT.md).** 2:55:13 at the Boston Marathon, age 20.
-> 4:40 mile, 16:40 5K, 1:23 half. Five marathons.
+> **Written by [Patrick Wiloak](./ABOUT.md)**, a normal person who got pretty fast and
+> learned a lot along the way: 2:55:13 at the Boston Marathon at age 20, a 4:40 mile,
+> 16:40 5K, 1:23 half. Five marathons.
 
 **📖 Read this online at [achilles.fit/guides](https://achilles.fit/guides)** - the
 published home of this guide, with working links, readable tables and no markdown

@@ -1,11 +1,12 @@
 # About the Author
 
-This guide is written by **Patrick Wiloak**.
+This guide is written by **Patrick Wiloak**, a normal person: not a pro, not a coach,
+just a mere mortal who got pretty fast and learned a lot along the way.
 
-I ran the 2013 Boston Marathon in **2:55:13** at age 20. I also ran a 4:40 mile, a
+Along the way I ran the 2013 Boston Marathon in **2:55:13** at age 20, a 4:40 mile, a
 16:40 5K, and a 1:23 half marathon, and I have finished five marathons.
 
-I am telling you that up front for one reason: so that when this guide says
+I am telling you that for one reason: so that when this guide says
 *run your easy runs slower*, you know it is coming from someone who was fast
 enough to ignore that advice, ignored it, and paid for it.
 

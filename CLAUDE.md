@@ -39,7 +39,7 @@ Edit markdown directly and commit with git. `python3 scripts/check_next_links.py
 
 ## Project Structure
 ```
-ABOUT.md        author credentials (Boston 2013 2:55:13, PR ladder) + the VDOT-gap thesis
+ABOUT.md        about the author (Boston 2013 2:55:13, PR ladder) + the VDOT-gap thesis
 fundamentals/   principles, workout types, aerobic system, recovery, progression,
                 strength training, injury prevention, fueling and nutrition
 concepts/       HR zones, VO2max/economy, lactate threshold, easy/hard rule, race-day execution
