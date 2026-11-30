@@ -35,7 +35,7 @@ This does not mean form is irrelevant. It means the honest position is "we know 
 
 ### Where the 180 number comes from
 
-The "180 spm" rule traces to Jack Daniels' observation that elite distance runners at the 1984 Olympics were very often at or above that rate, a point he made in *Daniels' Running Formula*.[2] That is a description of fast runners racing at fast paces. It is not a measured prescription for a recreational runner jogging at 9:30 per mile.
+The "180 spm" rule traces to Jack Daniels' observation that elite distance runners at the 1984 Olympics were very often at or above that rate, a point he made in *Daniels' Running Formula*.[2] It was a coach's count at one championship, not a controlled study. That is a description of fast runners racing at fast paces. It is not a measured prescription for a recreational runner jogging at 9:30 per mile.
 
 Cadence rises naturally with pace. A runner at 165 spm on easy runs can sit well above that at 5K pace without trying. Compare your cadence to your own easy-pace baseline, not to a headline number. The [glossary](../reference/glossary.md) entry gives the usual recreational range (about 160 to 180) and the same caveat.
 
@@ -49,7 +49,7 @@ Take a runner at an 8:00 per mile easy pace. That is 1,609 m in 480 seconds, or 
 | 168 spm (+5%) | 2.80 | about 1.20 m |
 | 176 spm (+10%) | 2.93 | about 1.14 m |
 
-The change is a few centimeters per step. That is the point: a 5 to 10% bump is a small shortening of the stride, which tends to bring the foot down closer to under the body and reduce the braking and joint loading that overstriding produces. Heiderscheit and colleagues found that a 10% increase in step rate reduced energy absorbed at the knee and, to a lesser degree, the hip, in a lab study of healthy runners.[3]
+The change is a few centimeters per step. That is the point: a 5 to 10% bump is a small shortening of the stride, which tends to bring the foot down closer to under the body and reduce the braking and joint loading that overstriding produces. Heiderscheit and colleagues tested 45 healthy recreational runners on a treadmill at a fixed speed: a 5% or 10% increase in step rate reduced the energy absorbed at the knee, and the 10% increase also reduced it at the hip.[3]
 
 Note what that study is and is not. It is a short lab experiment on joint mechanics. It supports using a higher step rate as one option for a runner with a knee-dominant problem. It does not show that higher cadence makes healthy runners faster or prevents injury in people who have none.
 
@@ -77,15 +77,15 @@ Expect it to feel odd at first and to raise effort slightly for a few weeks as i
 
 The heel-versus-forefoot argument is the most heated and least useful part of the form debate.
 
-- **Most runners heel strike,** including most recreational runners, and a large share of mid-pack runners in road races. Faster runners are more likely to land on the midfoot or forefoot, which again is mostly a consequence of speed.[4]
+- **Most runners heel strike.** In a count of 936 mostly recreational runners at the 10 km point of a road race, about 89% landed on the heel, and more had switched to a heel strike by 32 km. That share was higher than earlier counts in faster fields, and among the marathoners foot strike was not related to finish time.[4]
 - **Habitually barefoot runners often land on the forefoot,** with lower collision forces at impact than shod heel strikers (Lieberman and colleagues, 2010).[5] That is an observation about people who grew up barefoot. It does not show that switching a shod heel striker to a forefoot strike prevents injury.
-- **Heel strikers and forefoot strikers get different injuries, not fewer.** A retrospective study of collegiate cross-country runners found rearfoot strikers reported higher rates of repetitive stress injuries overall, but the design cannot show that foot strike caused them, and forefoot strikers load the calf and Achilles more.[6]
+- **The injury evidence is weak either way.** A retrospective study of 52 collegiate cross-country runners found that habitual rearfoot strikers reported about twice the rate of repetitive stress injuries, but the authors note the design cannot show that foot strike caused them, and one small team is not a general rule.[6] A forefoot strike also moves load onto the calf and Achilles, so a switch trades one set of stresses for another.
 
 Switching strike pattern is a significant change in tissue loading, particularly for the calf, Achilles and the small bones of the foot. If you do try it, treat it like a new shoe with a lower drop or a jump in mileage: a large, gradual progression, and not while injured. For most runners the practical advice is to ignore it, and to fix overstriding through cadence only if a specific problem calls for it.
 
 ## Stride Length, Bounce and Everything Else
 
-- **Stride length** is self-optimized. Cavanagh and Williams found in 1982 that runners' freely chosen stride length was at or very near the one that minimized oxygen cost; forcing longer or shorter strides raised it.[7] Overstriding is expensive, but so is artificially short striding at higher speeds.
+- **Stride length** is self-optimized. Cavanagh and Williams found in 1982, in ten trained recreational runners, that freely chosen stride length was at or very near the one that minimized oxygen cost; forcing longer or shorter strides raised it.[7] Overstriding is expensive, but so is artificially short striding at higher speeds.
 - **Vertical oscillation and ground contact time** correlate with economy in some studies. They are outputs of speed, stiffness and strength, and are better improved through [strength and power work](../fundamentals/strength-training.md) than by consciously "running tall" or "bouncing less."
 - **Arms and posture:** relaxed shoulders, hands not clenched, arms swinging forward and back and not across the body. These cost nothing to try and are low risk. The evidence is limited, but there is also little downside.
 
@@ -121,19 +121,19 @@ If the goal is a cheaper stride, the better-supported levers are not technique c
 
 ## References
 
-[1] Moore, I. S. (2016). "Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy." *Sports Medicine*, 46(6), 793-807.
+[1] Moore, I. S. (2016). "Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy." *Sports Medicine*, 46(6), 793-807. DOI: 10.1007/s40279-016-0474-4
 
 [2] Daniels, J. (2013). *Daniels' Running Formula* (3rd ed.). Human Kinetics. - Source of the elite-cadence observation behind the "180" rule of thumb.
 
-[3] Heiderscheit, B. C., Chumanov, E. S., Michalski, M. P., Wille, C. M., & Ryan, M. B. (2011). "Effects of step rate manipulation on joint mechanics during running." *Medicine & Science in Sports & Exercise*, 43(2), 296-302. DOI: 10.1249/MSS.0b013e3181ebedf4
+[3] Heiderscheit, B. C., Chumanov, E. S., Michalski, M. P., Wille, C. M., & Ryan, M. B. (2011). "Effects of step rate manipulation on joint mechanics during running." *Medicine & Science in Sports & Exercise*, 43(2), 296-302. DOI: 10.1249/MSS.0b013e3181ebedf4 (PMC3022995)
 
-[4] Larson, P., et al. (2011). "Foot strike patterns of recreational and sub-elite runners in a long-distance road race." *Journal of Sports Sciences*, 29(15), 1665-1673.
+[4] Larson, P., et al. (2011). "Foot strike patterns of recreational and sub-elite runners in a long-distance road race." *Journal of Sports Sciences*, 29(15), 1665-1673. DOI: 10.1080/02640414.2011.610347
 
-[5] Lieberman, D. E., et al. (2010). "Foot strike patterns and collision forces in habitually barefoot versus shod runners." *Nature*, 463, 531-535.
+[5] Lieberman, D. E., et al. (2010). "Foot strike patterns and collision forces in habitually barefoot versus shod runners." *Nature*, 463, 531-535. DOI: 10.1038/nature08723
 
-[6] Daoud, A. I., et al. (2012). "Foot strike and injury rates in endurance runners: a retrospective study." *Medicine & Science in Sports & Exercise*, 44(7), 1325-1334.
+[6] Daoud, A. I., et al. (2012). "Foot strike and injury rates in endurance runners: a retrospective study." *Medicine & Science in Sports & Exercise*, 44(7), 1325-1334. DOI: 10.1249/MSS.0b013e3182465115
 
-[7] Cavanagh, P. R., & Williams, K. R. (1982). "The effect of stride length variation on oxygen uptake during distance running." *Medicine & Science in Sports & Exercise*, 14(1), 30-35.
+[7] Cavanagh, P. R., & Williams, K. R. (1982). "The effect of stride length variation on oxygen uptake during distance running." *Medicine & Science in Sports & Exercise*, 14(1), 30-35. DOI: 10.1249/00005768-198201000-00006
 
 ---
 

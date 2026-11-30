@@ -26,8 +26,8 @@ That creates a competition for blood. The muscles want oxygen, the skin wants to
 
 There is no single exact formula, and anyone who offers one with false precision is overselling. What the evidence supports:
 
-- **Performance falls as temperature rises above a cool optimum.** Population data on marathon finishers show the fastest times in cool conditions and progressively slower times as it warms; see [Race Day Execution](../concepts/race-day-execution.md) for the temperature at which the penalty starts to matter.[1] The study also found that slower finishers lose more time than faster ones in the same conditions.
-- **Humidity and sun add to the penalty.** Researchers often use wet-bulb globe temperature (WBGT), which combines air temperature, humidity and radiant heat from the sun (and, depending on the version, wind), rather than air temperature alone. WBGT values read lower than air temperature, so do not compare them with air-temperature figures directly.
+- **Performance falls as temperature rises above a cool optimum.** Population data on marathon finishers show the fastest times in cool conditions and progressively slower times as it warms; see [Race Day Execution](../concepts/race-day-execution.md) for the temperature at which the penalty starts to matter.[1] That study, of seven major marathons over up to 36 years, found winning men about 1.7% off the course record in the coolest races (WBGT 5-10°C) and about 4.5% off in the warmest (20-25°C), with slower finishers losing more time than faster ones in the same conditions.
+- **Humidity and sun add to the penalty.** Researchers often use wet-bulb globe temperature (WBGT), which combines air temperature, humidity and radiant heat from the sun (and, depending on the version, wind), rather than air temperature alone. WBGT values usually read well below the air temperature, so do not compare them with air-temperature figures directly.
 
 ### A Rule of Thumb: Temperature Plus Dew Point
 
@@ -83,7 +83,7 @@ Some athletes use deliberate heat exposure (hot baths or sauna after runs, or tr
 
 At altitude the air is not "thinner" in oxygen percentage; the pressure is lower, so each breath delivers less oxygen into the blood. Maximal oxygen uptake falls, and with it the pace you can hold at a given effort. See [VO2 Max and Running Economy](../concepts/vo2max-economy.md) for what VO2 max is and why it matters.
 
-How much it drops depends on elevation and the individual. Research in endurance athletes found VO2 max and performance falling roughly in proportion to elevation, with sizeable differences between individuals.[2] The higher you go, the larger the loss.
+How much it drops depends on elevation and the individual. In a hypobaric-chamber study of eight endurance athletes, VO2 max fell linearly by about 6.3% per 1,000 m (individual range 4.6-7.5%), with losses measurable from as low as 800 m.[2] That is a small sample tested on acute exposure, but the direction is clear: the higher you go, the larger the loss.
 
 **Practical consequences:**
 
@@ -107,13 +107,13 @@ If you travel to race at altitude, two common approaches exist:
 - **Arrive as close to the race as possible** (within the day or two before). Acclimatization has not started, but neither have the worst of the early symptoms. This is the usual choice when there is no time to stay.
 - **Stay long enough to acclimatize** (about two weeks or more). Better in principle, but costs time and routine, and the disruption can offset the gain.
 
-The middle ground, arriving several days ahead, is generally considered the worst option because symptoms and sleep disruption peak around then. Individual response varies widely, so past experience at altitude is the best guide.
+The middle ground, arriving several days ahead, is often described as the worst option because symptoms and sleep disruption tend to peak around then. This advice comes mostly from coaching experience rather than controlled trials, and individual response varies widely, so past experience at altitude is the best guide.
 
 ### Altitude Training to Improve Sea-Level Racing
 
 Elite runners spend time at altitude hoping to improve sea-level performance. The evidence supports a more careful claim than the popular belief:
 
-- The best-supported model is "live high, train low": sleeping at moderate altitude while doing quality sessions at lower elevation, which was tested in a well-known study of collegiate runners.[3]
+- The best-supported model is "live high, train low": sleeping at moderate altitude while doing quality sessions at lower elevation, which was tested in a well-known study of 39 competitive runners: after four weeks, only the live-high, train-low group improved its 5,000 m time trial (by about 13 seconds on average).[3]
 - Results vary substantially between individuals, and some athletes do not respond.
 - Merely living or training at altitude without the ability to run hard sessions may reduce training quality.
 - Altitude camps cost time, money and recovery, and are not a requirement for improvement. Most runners will gain far more from consistent, well-structured training at home.
@@ -153,9 +153,9 @@ Elite runners spend time at altitude hoping to improve sea-level performance. Th
 
 [1] Ely, M. R., Cheuvront, S. N., Roberts, W. O., & Montain, S. J. (2007). "Impact of weather on marathon-running performance." *Medicine and Science in Sports and Exercise*, 39(3), 487-493. DOI: 10.1249/mss.0b013e31802d3aba
 
-[2] Wehrlin, J. P., & Hallén, J. (2006). "Linear decrease in VO2max and performance with increasing altitude in endurance athletes." *European Journal of Applied Physiology*, 96(4), 404-412.
+[2] Wehrlin, J. P., & Hallén, J. (2006). "Linear decrease in VO2max and performance with increasing altitude in endurance athletes." *European Journal of Applied Physiology*, 96(4), 404-412. DOI: 10.1007/s00421-005-0081-9
 
-[3] Levine, B. D., & Stray-Gundersen, J. (1997). "Living high-training low: effect of moderate-altitude acclimatization with low-altitude training on performance." *Journal of Applied Physiology*, 83(1), 102-112.
+[3] Levine, B. D., & Stray-Gundersen, J. (1997). "Living high-training low: effect of moderate-altitude acclimatization with low-altitude training on performance." *Journal of Applied Physiology*, 83(1), 102-112. DOI: 10.1152/jappl.1997.83.1.102
 
 ---
 
