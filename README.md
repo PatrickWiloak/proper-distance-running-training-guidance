@@ -159,6 +159,7 @@ diagnose a training-load error in hindsight if you never wrote the load down.
 | [Strength Training](./fundamentals/strength-training.md) | Improves running economy without moving VO₂max. Most runners skip it. |
 | [Injury Prevention](./fundamentals/injury-prevention.md) | Most running injuries are load errors, not biomechanical flaws. |
 | [Fueling and Nutrition](./fundamentals/fueling-and-nutrition.md) | Daily carbohydrate, race fueling, and why the wall exists. |
+| [Heat, Humidity and Altitude](./fundamentals/heat-humidity-altitude.md) | How much to slow down, how to acclimatize, and what the evidence supports. |
 
 **Key concepts**
 
@@ -168,6 +169,7 @@ diagnose a training-load error in hindsight if you never wrote the load down.
 | [VO₂max and Running Economy](./concepts/vo2max-economy.md) | What actually determines endurance performance. |
 | [Lactate Threshold](./concepts/lactate-threshold.md) | The single most trainable metric you have. |
 | [The Easy/Hard Rule](./concepts/easy-hard.md) | Why polarized (80/20) training works, and what the gray zone cost me. |
+| [Running Form and Cadence](./concepts/running-form-and-cadence.md) | Why form coaching has thin evidence, and when a small cadence bump helps. |
 | [Race Day Execution](./concepts/race-day-execution.md) | Pacing, tapering, the even split. Built on my Boston splits. |
 
 **Training systems**

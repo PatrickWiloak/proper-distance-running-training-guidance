@@ -14,9 +14,9 @@ Working task list for **proper-distance-running-training-guidance**. Read this a
 
 ### 🟠 Discoverability (added 2026-08-31)
 
-- [ ] **Upload the social preview image.** A 1280x640 card is rendered at
-      `/tmp/claude-1000/-home-plw-coding/4ffb6de8-198a-4962-8a8b-1f54e9ab4159/scratchpad/social/proper-distance-running-training-guidance-social-1280x640-31AUG2026.png`.
-      Upload via **Settings → General → Social preview** (not exposed by the GitHub API).
+- [ ] **Upload the social preview image.** The 2026-08-31 1280x640 render lived in a session
+      scratchpad and is gone (checked 2026-12-06); re-render the card, then upload via
+      **Settings → General → Social preview** (not exposed by the GitHub API).
 - [x] ✅ 2026-10-17 (already pushed, commit 3ae26b2) **Commit and push the new `LICENSE` (CC BY 4.0) and the README header.** Until they land,
       GitHub shows the repo as unlicensed and the README carries no badges or branding. CC BY
       rather than MIT because this repo is 97k words of prose and zero code files.
